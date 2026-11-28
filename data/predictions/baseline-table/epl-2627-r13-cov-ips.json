@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "cd80259216e07dd70c4abf4dea5204ced3380e62f17324821039291587223d45",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-01T20:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-11-28T23:04:28.949Z",
+  "matchId": "epl-2627-r13-cov-ips",
+  "note": "table positions 16 v 15",
+  "over25": true,
+  "pick": "A",
+  "probs": {
+    "A": 0.5,
+    "D": 0.26,
+    "H": 0.24
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
