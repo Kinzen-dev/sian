@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "7d58342c93b2bdfb7c358f26600124000810c6ac9280576f95e3194f3d7a94c3",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-02T19:30:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-11-29T23:27:59.625Z",
+  "matchId": "epl-2627-r13-che-cry",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

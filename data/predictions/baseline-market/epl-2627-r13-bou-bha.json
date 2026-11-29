@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "60fd9ad0c8fea8759c765a395dee1a882ccc197f43e93dbb79aa6d3dd066f24e",
+  "guruId": "baseline-market",
+  "kickoffUtc": "2026-12-02T20:15:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-11-29T23:27:59.625Z",
+  "matchId": "epl-2627-r13-bou-bha",
+  "note": "market median of 21 books",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.2934,
+    "D": 0.2667,
+    "H": 0.4399
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

@@ -1,0 +1,25 @@
+{
+  "brier": 0.3752,
+  "guruId": "baseline-table",
+  "late": false,
+  "logLoss": 0.6931471805599453,
+  "marketFavourite": "H",
+  "matchId": "epl-2627-r12-cry-hul",
+  "points": {
+    "btts": 0.5,
+    "exact": 0,
+    "ou": 0.5,
+    "outcome": 1,
+    "total": 3,
+    "upset": 1
+  },
+  "result": {
+    "away": 3,
+    "home": 2,
+    "outcome": "A"
+  },
+  "resultHash": "66bb78e8a32c003913284de62ad9ed06132c3f1884bea454c1e0cf9534ddd63a",
+  "schemaVersion": 1,
+  "scoredAt": "2026-11-29T23:28:00.739Z",
+  "void": null
+}

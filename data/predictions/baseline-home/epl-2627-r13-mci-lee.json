@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "574968e2b7150bce120c48825a2b4baf31feaabf3f01514224a4db86e973d48b",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-02T19:30:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-11-29T23:27:59.625Z",
+  "matchId": "epl-2627-r13-mci-lee",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

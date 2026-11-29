@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "23f84177810a37513da16c3272d31a7d754ccd4ac72c5fd560e75c0cd0f2a3ff",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-02T19:30:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-11-29T23:27:59.625Z",
+  "matchId": "epl-2627-r13-liv-sun",
+  "note": "table positions 4 v 18",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.24,
+    "D": 0.26,
+    "H": 0.5
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
