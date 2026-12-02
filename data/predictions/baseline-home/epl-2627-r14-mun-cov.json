@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "bfe0f6da951402af8852bee5df504d7429195973ea6ac24d75963f82c3e5fc54",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-05T15:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-02T18:03:35.906Z",
+  "matchId": "epl-2627-r14-mun-cov",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

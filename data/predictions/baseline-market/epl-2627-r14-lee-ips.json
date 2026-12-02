@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "d000c521dc802f028e32936c24201f40d55548e50d1102a6988ed7b44f94701c",
+  "guruId": "baseline-market",
+  "kickoffUtc": "2026-12-05T15:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-02T18:03:35.906Z",
+  "matchId": "epl-2627-r14-lee-ips",
+  "note": "market median of 20 books",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.1509,
+    "D": 0.207,
+    "H": 0.6421
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

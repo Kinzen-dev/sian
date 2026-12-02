@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "4bba6ddb2792d208aaffffd65b22fe67b24eb139013b87ecb5e62a2aabf6a4bb",
+  "guruId": "baseline-market",
+  "kickoffUtc": "2026-12-05T15:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-02T18:03:35.906Z",
+  "matchId": "epl-2627-r14-bou-hul",
+  "note": "market median of 20 books",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.126,
+    "D": 0.1899,
+    "H": 0.684
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

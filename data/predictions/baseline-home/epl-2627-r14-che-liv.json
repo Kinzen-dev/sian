@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "6699dee989d3ca47135b54da2a03f3b542f66c9f39f7c010bc1c25e6988594b7",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-05T12:30:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-02T18:03:35.906Z",
+  "matchId": "epl-2627-r14-che-liv",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
