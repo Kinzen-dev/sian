@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "c53cff00bbc472d9262d7ccb2e0cc1d3d08b588e1cbee4b4fa796582d6703c4e",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-05T20:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-03T00:07:07.399Z",
+  "matchId": "epl-2627-r14-bre-mci",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
