@@ -1,0 +1,14 @@
+{
+  "brier": null,
+  "guruId": "baseline-home",
+  "late": false,
+  "logLoss": null,
+  "marketFavourite": null,
+  "matchId": "epl-2627-r14-mun-cov",
+  "points": null,
+  "result": null,
+  "resultHash": "void",
+  "schemaVersion": 1,
+  "scoredAt": "2026-12-05T18:02:38.911Z",
+  "void": "rescheduled"
+}

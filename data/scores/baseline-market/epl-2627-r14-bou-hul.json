@@ -1,0 +1,25 @@
+{
+  "brier": 1.26779401,
+  "guruId": "baseline-market",
+  "late": false,
+  "logLoss": 2.071473372030659,
+  "marketFavourite": "H",
+  "matchId": "epl-2627-r14-bou-hul",
+  "points": {
+    "btts": 0,
+    "exact": 0,
+    "ou": 0,
+    "outcome": 0,
+    "total": 0,
+    "upset": 0
+  },
+  "result": {
+    "away": 2,
+    "home": 0,
+    "outcome": "A"
+  },
+  "resultHash": "27e955333e6884ebeb33044da141167a02359c621c4ecdc8eb2f0eadbf8cf61e",
+  "schemaVersion": 1,
+  "scoredAt": "2026-12-05T18:02:38.911Z",
+  "void": null
+}

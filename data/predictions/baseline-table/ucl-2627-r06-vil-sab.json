@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "54a76d4d7c37c26195dac820d51e546d35fd6bea8a9d2addccc578416f4c1d0d",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-08T17:45:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-05T18:02:38.163Z",
+  "matchId": "ucl-2627-r06-vil-sab",
+  "note": "table positions 24 v 33",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.24,
+    "D": 0.26,
+    "H": 0.5
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
