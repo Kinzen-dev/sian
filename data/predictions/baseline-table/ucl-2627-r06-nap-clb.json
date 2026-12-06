@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "d6917e9d5f1d74f989852d76f7037d25e751876a704428b39e7ab11c593017be",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-08T20:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-06T00:05:14.654Z",
+  "matchId": "ucl-2627-r06-nap-clb",
+  "note": "table positions 28 v 13",
+  "over25": true,
+  "pick": "A",
+  "probs": {
+    "A": 0.5,
+    "D": 0.26,
+    "H": 0.24
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

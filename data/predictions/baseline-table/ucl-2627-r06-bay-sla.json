@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "631ac016ca2dca12c9e66366f838795b7a73a20fbef152d3e12cdc96c399b775",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-08T20:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-06T00:05:14.654Z",
+  "matchId": "ucl-2627-r06-bay-sla",
+  "note": "table positions 15 v 35",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.24,
+    "D": 0.26,
+    "H": 0.5
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

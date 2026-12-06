@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "aa519bd1ca1b6b3a9fe9d5144eeb3d33f644d4783fda586bcf3281a02f8324c9",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-08T20:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-06T00:05:14.654Z",
+  "matchId": "ucl-2627-r06-rom-scp",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.3,
+    "D": 0.22,
+    "H": 0.48
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

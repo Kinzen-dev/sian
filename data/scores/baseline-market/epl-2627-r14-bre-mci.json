@@ -1,0 +1,25 @@
+{
+  "brier": 0.8676852899999999,
+  "guruId": "baseline-market",
+  "late": false,
+  "logLoss": 1.404865746705326,
+  "marketFavourite": "A",
+  "matchId": "epl-2627-r14-bre-mci",
+  "points": {
+    "btts": 0.5,
+    "exact": 0,
+    "ou": 0,
+    "outcome": 0,
+    "total": 0.5,
+    "upset": 0
+  },
+  "result": {
+    "away": 1,
+    "home": 1,
+    "outcome": "D"
+  },
+  "resultHash": "59510d91a04a1af467946ec474bb7593d71a8af45f3dc1911dd5b3cbf62478a2",
+  "schemaVersion": 1,
+  "scoredAt": "2026-12-06T00:05:15.538Z",
+  "void": null
+}
