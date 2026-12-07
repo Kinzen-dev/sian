@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "241a4a52970bed0d653c5a324123ce753d09b98256ee37a77b189f2b559aa788",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-07T00:05:39.252Z",
+  "matchId": "ucl-2627-r06-ars-rma",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.3,
+    "D": 0.22,
+    "H": 0.48
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "8b22e10e5f5d496b0eb7b23a753d95fbe5bcf5a7e14186c4860536482f1e52b4",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-07T00:05:39.252Z",
+  "matchId": "ucl-2627-r06-stu-lil",
+  "note": "table positions 17 v 29",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.24,
+    "D": 0.26,
+    "H": 0.5
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

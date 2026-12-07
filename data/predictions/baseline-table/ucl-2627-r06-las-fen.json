@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "9b97494796b19bb3f43874143ff4adb0c7247d4a5c98d1dafefaecd96f88b972",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-09T20:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-07T00:05:39.252Z",
+  "matchId": "ucl-2627-r06-las-fen",
+  "note": "table positions 21 v 16",
+  "over25": true,
+  "pick": "A",
+  "probs": {
+    "A": 0.5,
+    "D": 0.26,
+    "H": 0.24
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
