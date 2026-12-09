@@ -1,0 +1,311 @@
+{
+  "away": {
+    "formAll": [
+      {
+        "competition": "epl",
+        "date": "2026-12-05T20:00:00.000Z",
+        "goalsAgainst": 1,
+        "goalsFor": 1,
+        "matchId": "epl-2627-r14-bre-mci",
+        "opponentId": "man-city",
+        "result": "D",
+        "venue": "H",
+        "xgAgainst": 2.37,
+        "xgFor": 2.22
+      },
+      {
+        "competition": "epl",
+        "date": "2026-12-02T20:15:00.000Z",
+        "goalsAgainst": 1,
+        "goalsFor": 1,
+        "matchId": "epl-2627-r13-bre-ars",
+        "opponentId": "arsenal",
+        "result": "D",
+        "venue": "H",
+        "xgAgainst": 2.9,
+        "xgFor": 1.41
+      },
+      {
+        "competition": "epl",
+        "date": "2026-11-28T15:00:00.000Z",
+        "goalsAgainst": 0,
+        "goalsFor": 4,
+        "matchId": "epl-2627-r12-mun-bre",
+        "opponentId": "man-utd",
+        "result": "W",
+        "venue": "A",
+        "xgAgainst": 2.39,
+        "xgFor": 2.43
+      },
+      {
+        "competition": "epl",
+        "date": "2026-11-23T20:00:00.000Z",
+        "goalsAgainst": 0,
+        "goalsFor": 4,
+        "matchId": "epl-2627-r11-bre-eve",
+        "opponentId": "everton",
+        "result": "W",
+        "venue": "H",
+        "xgAgainst": 0.23,
+        "xgFor": 2.77
+      },
+      {
+        "competition": "epl",
+        "date": "2026-11-08T14:00:00.000Z",
+        "goalsAgainst": 2,
+        "goalsFor": 0,
+        "matchId": "epl-2627-r10-bha-bre",
+        "opponentId": "brighton",
+        "result": "L",
+        "venue": "A",
+        "xgAgainst": 2.11,
+        "xgFor": 0.59
+      }
+    ],
+    "formComp": [
+      {
+        "competition": "epl",
+        "date": "2026-12-05T20:00:00.000Z",
+        "goalsAgainst": 1,
+        "goalsFor": 1,
+        "matchId": "epl-2627-r14-bre-mci",
+        "opponentId": "man-city",
+        "result": "D",
+        "venue": "H",
+        "xgAgainst": 2.37,
+        "xgFor": 2.22
+      },
+      {
+        "competition": "epl",
+        "date": "2026-12-02T20:15:00.000Z",
+        "goalsAgainst": 1,
+        "goalsFor": 1,
+        "matchId": "epl-2627-r13-bre-ars",
+        "opponentId": "arsenal",
+        "result": "D",
+        "venue": "H",
+        "xgAgainst": 2.9,
+        "xgFor": 1.41
+      },
+      {
+        "competition": "epl",
+        "date": "2026-11-28T15:00:00.000Z",
+        "goalsAgainst": 0,
+        "goalsFor": 4,
+        "matchId": "epl-2627-r12-mun-bre",
+        "opponentId": "man-utd",
+        "result": "W",
+        "venue": "A",
+        "xgAgainst": 2.39,
+        "xgFor": 2.43
+      },
+      {
+        "competition": "epl",
+        "date": "2026-11-23T20:00:00.000Z",
+        "goalsAgainst": 0,
+        "goalsFor": 4,
+        "matchId": "epl-2627-r11-bre-eve",
+        "opponentId": "everton",
+        "result": "W",
+        "venue": "H",
+        "xgAgainst": 0.23,
+        "xgFor": 2.77
+      },
+      {
+        "competition": "epl",
+        "date": "2026-11-08T14:00:00.000Z",
+        "goalsAgainst": 2,
+        "goalsFor": 0,
+        "matchId": "epl-2627-r10-bha-bre",
+        "opponentId": "brighton",
+        "result": "L",
+        "venue": "A",
+        "xgAgainst": 2.11,
+        "xgFor": 0.59
+      }
+    ],
+    "restDays": 6,
+    "standing": {
+      "drawn": 7,
+      "ga": 13,
+      "gd": 13,
+      "gf": 26,
+      "lost": 2,
+      "played": 14,
+      "pos": 6,
+      "pts": 22,
+      "won": 5
+    },
+    "teamId": "brentford"
+  },
+  "baseRates": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45,
+    "btts": 0.52,
+    "over25": 0.55
+  },
+  "builtAt": "2026-12-09T18:03:08.163Z",
+  "competition": "epl",
+  "h2h": [],
+  "home": {
+    "formAll": [
+      {
+        "competition": "epl",
+        "date": "2026-12-06T14:00:00.000Z",
+        "goalsAgainst": 2,
+        "goalsFor": 2,
+        "matchId": "epl-2627-r14-eve-ful",
+        "opponentId": "everton",
+        "result": "D",
+        "venue": "A",
+        "xgAgainst": 2.57,
+        "xgFor": 1.63
+      },
+      {
+        "competition": "epl",
+        "date": "2026-12-03T20:00:00.000Z",
+        "goalsAgainst": 1,
+        "goalsFor": 1,
+        "matchId": "epl-2627-r13-tot-ful",
+        "opponentId": "tottenham",
+        "result": "D",
+        "venue": "A",
+        "xgAgainst": 0.49,
+        "xgFor": 0.85
+      },
+      {
+        "competition": "epl",
+        "date": "2026-11-29T14:05:00.000Z",
+        "goalsAgainst": 2,
+        "goalsFor": 1,
+        "matchId": "epl-2627-r12-ful-bou",
+        "opponentId": "bournemouth",
+        "result": "L",
+        "venue": "H",
+        "xgAgainst": 1.85,
+        "xgFor": 1.6
+      },
+      {
+        "competition": "epl",
+        "date": "2026-11-21T12:30:00.000Z",
+        "goalsAgainst": 1,
+        "goalsFor": 1,
+        "matchId": "epl-2627-r11-mci-ful",
+        "opponentId": "man-city",
+        "result": "D",
+        "venue": "A",
+        "xgAgainst": 1.87,
+        "xgFor": 0.74
+      },
+      {
+        "competition": "epl",
+        "date": "2026-11-07T15:00:00.000Z",
+        "goalsAgainst": 1,
+        "goalsFor": 1,
+        "matchId": "epl-2627-r10-ful-new",
+        "opponentId": "newcastle",
+        "result": "D",
+        "venue": "H",
+        "xgAgainst": 1.14,
+        "xgFor": 0.7
+      }
+    ],
+    "formComp": [
+      {
+        "competition": "epl",
+        "date": "2026-12-06T14:00:00.000Z",
+        "goalsAgainst": 2,
+        "goalsFor": 2,
+        "matchId": "epl-2627-r14-eve-ful",
+        "opponentId": "everton",
+        "result": "D",
+        "venue": "A",
+        "xgAgainst": 2.57,
+        "xgFor": 1.63
+      },
+      {
+        "competition": "epl",
+        "date": "2026-12-03T20:00:00.000Z",
+        "goalsAgainst": 1,
+        "goalsFor": 1,
+        "matchId": "epl-2627-r13-tot-ful",
+        "opponentId": "tottenham",
+        "result": "D",
+        "venue": "A",
+        "xgAgainst": 0.49,
+        "xgFor": 0.85
+      },
+      {
+        "competition": "epl",
+        "date": "2026-11-29T14:05:00.000Z",
+        "goalsAgainst": 2,
+        "goalsFor": 1,
+        "matchId": "epl-2627-r12-ful-bou",
+        "opponentId": "bournemouth",
+        "result": "L",
+        "venue": "H",
+        "xgAgainst": 1.85,
+        "xgFor": 1.6
+      },
+      {
+        "competition": "epl",
+        "date": "2026-11-21T12:30:00.000Z",
+        "goalsAgainst": 1,
+        "goalsFor": 1,
+        "matchId": "epl-2627-r11-mci-ful",
+        "opponentId": "man-city",
+        "result": "D",
+        "venue": "A",
+        "xgAgainst": 1.87,
+        "xgFor": 0.74
+      },
+      {
+        "competition": "epl",
+        "date": "2026-11-07T15:00:00.000Z",
+        "goalsAgainst": 1,
+        "goalsFor": 1,
+        "matchId": "epl-2627-r10-ful-new",
+        "opponentId": "newcastle",
+        "result": "D",
+        "venue": "H",
+        "xgAgainst": 1.14,
+        "xgFor": 0.7
+      }
+    ],
+    "restDays": 6,
+    "standing": {
+      "drawn": 7,
+      "ga": 18,
+      "gd": -3,
+      "gf": 15,
+      "lost": 5,
+      "played": 14,
+      "pos": 16,
+      "pts": 13,
+      "won": 2
+    },
+    "teamId": "fulham"
+  },
+  "kickoffUtc": "2026-12-12T15:00:00.000Z",
+  "market": {
+    "capturedAt": "2026-12-09T18:03:08.163Z",
+    "favourite": "A",
+    "method": "median-devig",
+    "n": 21,
+    "probs": {
+      "A": 0.4115,
+      "D": 0.2731,
+      "H": 0.3155
+    }
+  },
+  "matchId": "epl-2627-r15-ful-bre",
+  "notes": [
+    "market: 21 bookmakers, median de-vig",
+    "xG: EPL post-match figures from football-data.co.uk where available"
+  ],
+  "round": 15,
+  "schemaVersion": 1,
+  "season": "2627",
+  "seedRank": null
+}

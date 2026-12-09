@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "7d0d0a034054c802a210dcc488bf41688457a59eb18fcda375c8ec8e6f87ba47",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-12T15:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-09T18:03:08.770Z",
+  "matchId": "epl-2627-r15-liv-lee",
+  "note": "table positions 3 v 5",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.24,
+    "D": 0.26,
+    "H": 0.5
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

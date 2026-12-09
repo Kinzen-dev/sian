@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "f04bf16cb102929d6b24ea29b4132af3e056c9f778b25bc1bcb09a49582eda6a",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-12T15:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-09T18:03:08.770Z",
+  "matchId": "epl-2627-r15-ful-bre",
+  "note": "table positions 16 v 6",
+  "over25": true,
+  "pick": "A",
+  "probs": {
+    "A": 0.5,
+    "D": 0.26,
+    "H": 0.24
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
