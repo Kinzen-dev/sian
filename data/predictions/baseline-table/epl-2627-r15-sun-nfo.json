@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "71af653b64a4d6c116c418bd2bc30ebec8207c3315431a7e2ac492c82e19d724",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-13T14:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-10T18:02:55.552Z",
+  "matchId": "epl-2627-r15-sun-nfo",
+  "note": "table positions 18 v 15",
+  "over25": true,
+  "pick": "A",
+  "probs": {
+    "A": 0.5,
+    "D": 0.26,
+    "H": 0.24
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
