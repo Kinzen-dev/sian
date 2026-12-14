@@ -1,0 +1,25 @@
+{
+  "brier": 0.7674517099999999,
+  "guruId": "baseline-market",
+  "late": false,
+  "logLoss": 1.2238354334221877,
+  "marketFavourite": "A",
+  "matchId": "epl-2627-r15-cry-mun",
+  "points": {
+    "btts": 0.5,
+    "exact": 0,
+    "ou": 0.5,
+    "outcome": 0,
+    "total": 1,
+    "upset": 0
+  },
+  "result": {
+    "away": 1,
+    "home": 2,
+    "outcome": "H"
+  },
+  "resultHash": "e2433ac3278279ac90b51abed3d4dd9057d9e1f66541ad9cdfd13762a30e5a43",
+  "schemaVersion": 1,
+  "scoredAt": "2026-12-14T06:05:15.701Z",
+  "void": null
+}
