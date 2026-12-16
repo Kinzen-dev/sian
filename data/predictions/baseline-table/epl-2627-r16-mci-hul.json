@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "85741e7cef17f964a0fcf995413a67f259a5d4fca4a0cee3de8d08e780a1784b",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-19T15:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-16T18:02:53.935Z",
+  "matchId": "epl-2627-r16-mci-hul",
+  "note": "table positions 2 v 6",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.24,
+    "D": 0.26,
+    "H": 0.5
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

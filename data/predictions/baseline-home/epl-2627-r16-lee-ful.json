@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "098225698feb26c4588aa6d6a09e4a5b9e7420549a1ce36c1b8989b24b1b1edc",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-19T15:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-16T18:02:53.935Z",
+  "matchId": "epl-2627-r16-lee-ful",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "b1e335e975425d1734016bf995e7543180b142b44a91b18cf4ed67d1fdb5cec0",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-19T17:30:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-16T18:02:53.935Z",
+  "matchId": "epl-2627-r16-liv-tot",
+  "note": "table positions 4 v 12",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.24,
+    "D": 0.26,
+    "H": 0.5
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
