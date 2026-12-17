@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "0edbc67910e2963f3178f46cad1029128a16b3c03bd66654947a634d1962277e",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-20T14:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-17T18:02:28.344Z",
+  "matchId": "epl-2627-r16-nfo-eve",
+  "note": "table positions 14 v 13",
+  "over25": true,
+  "pick": "A",
+  "probs": {
+    "A": 0.5,
+    "D": 0.26,
+    "H": 0.24
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

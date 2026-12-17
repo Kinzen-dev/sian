@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "9a41abb6155e002bfbe9ce59fc4fff0d1c89fdc01acca4b22e6494dc5535ec5a",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-20T14:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-17T18:02:28.344Z",
+  "matchId": "epl-2627-r16-sun-cry",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
