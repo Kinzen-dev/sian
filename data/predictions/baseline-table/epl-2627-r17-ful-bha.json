@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "d1095ad0e14ec3d8073a24fdbb312ea35162c0985c1712cd28977e23fd56ae05",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2026-12-26T15:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-23T18:02:26.314Z",
+  "matchId": "epl-2627-r17-ful-bha",
+  "note": "table positions 17 v 3",
+  "over25": true,
+  "pick": "A",
+  "probs": {
+    "A": 0.5,
+    "D": 0.26,
+    "H": 0.24
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
