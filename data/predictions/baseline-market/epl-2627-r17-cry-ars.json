@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "dc176400474f9fd4c6ada61587f3cb38b11d38fca1b54b7c5ea0073aba0f637a",
+  "guruId": "baseline-market",
+  "kickoffUtc": "2026-12-27T19:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-25T00:04:20.791Z",
+  "matchId": "epl-2627-r17-cry-ars",
+  "note": "market median of 19 books",
+  "over25": true,
+  "pick": "A",
+  "probs": {
+    "A": 0.67,
+    "D": 0.1946,
+    "H": 0.1354
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
