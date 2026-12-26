@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-26T12:03:16.788Z",
-  "lastRefreshAt": "2026-12-26T12:03:12.004Z",
+  "generatedAt": "2026-12-26T18:02:43.691Z",
+  "lastRefreshAt": "2026-12-26T18:02:38.312Z",
   "lastScoreAt": null,
   "pending": {
     "factpacks": 0,
-    "predictions": 10,
+    "predictions": 4,
     "scores": 0
   },
   "sources": {
     "football-data.co.uk": {
-      "at": "2026-12-26T12:03:12.004Z",
+      "at": "2026-12-26T18:02:38.312Z",
       "note": "160 matches with xG",
       "ok": true
     },
     "football-data.org:epl": {
-      "at": "2026-12-26T12:03:12.004Z",
+      "at": "2026-12-26T18:02:38.312Z",
       "note": "380 matches",
       "ok": true
     },
     "football-data.org:ucl": {
-      "at": "2026-12-26T12:03:12.004Z",
+      "at": "2026-12-26T18:02:38.312Z",
       "note": "144 matches",
       "ok": true
     },
     "manual-uefa-release": {
-      "at": "2026-12-26T12:03:12.004Z",
+      "at": "2026-12-26T18:02:38.312Z",
       "ok": true
     },
     "openfootball": {
-      "at": "2026-12-26T12:03:12.004Z",
+      "at": "2026-12-26T18:02:38.312Z",
       "note": "[\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"matches\",\n      22,\n      \"score\"\n    ],\n    \"message\": \"Invalid input: expected object, received array\"\n  },\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"matches\",\n      27,\n      \"score\"\n    ],\n    \"message\": \"Invalid input: expected object, received array\"\n  },\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"matches\",\n      31,\n      \"score\"\n    ],\n    \"message\": \"Invalid input: expected object, received array\"\n  },\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"matches\",\n      35,\n      \"score\"\n    ],\n    \"message\": \"Invalid input: expected object, received array\"\n  },\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"matches\",\n      47,\n      \"score\"\n    ],\n    \"message\": \"Invalid input: expected object, received array\"\n  }\n]",
       "ok": false
     }
