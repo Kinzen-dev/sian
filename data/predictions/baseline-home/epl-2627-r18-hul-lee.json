@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "4a2e88f5b6509eddf56f0208c41f07564f68dd809e1236884a27a7025622210b",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-29T19:30:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-27T00:05:20.347Z",
+  "matchId": "epl-2627-r18-hul-lee",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

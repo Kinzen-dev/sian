@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "ac1357cf8681701da9fd34a3359e1fef2007a84693873a1a753012bac675f140",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-29T20:15:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-27T00:05:20.347Z",
+  "matchId": "epl-2627-r18-eve-mci",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
