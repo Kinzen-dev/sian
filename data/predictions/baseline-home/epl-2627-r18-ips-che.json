@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "51bd9d27d0c7373f0ff82d92813ac0dc841220b4fdde35780cfaca7db6f4f333",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-30T20:15:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-28T00:05:55.459Z",
+  "matchId": "epl-2627-r18-ips-che",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

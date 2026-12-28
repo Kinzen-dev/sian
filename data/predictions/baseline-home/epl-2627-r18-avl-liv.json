@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "273243bb1a75e9da8f8f787079e2564027d7f46a3ddc90984d452f308da3cd6f",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2026-12-30T20:15:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-28T00:05:55.459Z",
+  "matchId": "epl-2627-r18-avl-liv",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
