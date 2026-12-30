@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "89477a9a0d45e2f4b80884031729e06f3b8788e76766939287161bb6a54e9125",
+  "guruId": "baseline-market",
+  "kickoffUtc": "2027-01-01T20:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-30T00:04:52.677Z",
+  "matchId": "epl-2627-r19-lee-eve",
+  "note": "market median of 21 books",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.2181,
+    "D": 0.2694,
+    "H": 0.5124
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
