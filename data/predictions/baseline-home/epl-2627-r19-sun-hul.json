@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "a7301b18ee18436389f75022dfdd9c7e68897f2e50e4ab5b0314687599c10650",
+  "guruId": "baseline-home",
+  "kickoffUtc": "2027-01-02T15:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-30T18:02:36.036Z",
+  "matchId": "epl-2627-r19-sun-hul",
+  "note": "always home, league base rates",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.31,
+    "D": 0.24,
+    "H": 0.45
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

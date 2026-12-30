@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "19eea09099f3e996da262ad03591ca143a6663a498e0dbae2fd627cb6494dbaf",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2027-01-02T15:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-30T18:02:36.036Z",
+  "matchId": "epl-2627-r19-nfo-ful",
+  "note": "table positions 14 v 18",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.24,
+    "D": 0.26,
+    "H": 0.5
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}

@@ -1,0 +1,19 @@
+{
+  "btts": true,
+  "factpackHash": "bbc5779ed6f31450fadfe718a86bfffafb275c28a55103a6c6fa4eac9914f79a",
+  "guruId": "baseline-table",
+  "kickoffUtc": "2027-01-02T15:00:00.000Z",
+  "kind": "baseline",
+  "lockedAt": "2026-12-30T18:02:36.036Z",
+  "matchId": "epl-2627-r19-liv-cov",
+  "note": "table positions 5 v 16",
+  "over25": true,
+  "pick": "H",
+  "probs": {
+    "A": 0.24,
+    "D": 0.26,
+    "H": 0.5
+  },
+  "schemaVersion": 1,
+  "scoreline": null
+}
