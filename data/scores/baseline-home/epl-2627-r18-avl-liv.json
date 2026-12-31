@@ -1,0 +1,25 @@
+{
+  "brier": 0.7362,
+  "guruId": "baseline-home",
+  "late": false,
+  "logLoss": 1.171182981502945,
+  "marketFavourite": "A",
+  "matchId": "epl-2627-r18-avl-liv",
+  "points": {
+    "btts": 0.5,
+    "exact": 0,
+    "ou": 0.5,
+    "outcome": 0,
+    "total": 1,
+    "upset": 0
+  },
+  "result": {
+    "away": 5,
+    "home": 2,
+    "outcome": "A"
+  },
+  "resultHash": "854988b0b0ed57b1e736f9654df0ed0092b884a90802392a15114aac5fe93ee2",
+  "schemaVersion": 1,
+  "scoredAt": "2026-12-31T00:04:45.610Z",
+  "void": null
+}
