@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T06:03:53.003Z",
-  "lastRefreshAt": "2027-01-01T06:03:49.259Z",
+  "generatedAt": "2027-01-01T12:03:58.961Z",
+  "lastRefreshAt": "2027-01-01T12:03:54.156Z",
   "lastScoreAt": null,
   "pending": {
     "factpacks": 0,
@@ -9,26 +9,26 @@
   },
   "sources": {
     "football-data.co.uk": {
-      "at": "2027-01-01T06:03:49.259Z",
+      "at": "2027-01-01T12:03:54.156Z",
       "note": "180 matches with xG",
       "ok": true
     },
     "football-data.org:epl": {
-      "at": "2027-01-01T06:03:49.259Z",
+      "at": "2027-01-01T12:03:54.156Z",
       "note": "380 matches",
       "ok": true
     },
     "football-data.org:ucl": {
-      "at": "2027-01-01T06:03:49.259Z",
+      "at": "2027-01-01T12:03:54.156Z",
       "note": "144 matches",
       "ok": true
     },
     "manual-uefa-release": {
-      "at": "2027-01-01T06:03:49.259Z",
+      "at": "2027-01-01T12:03:54.156Z",
       "ok": true
     },
     "openfootball": {
-      "at": "2027-01-01T06:03:49.259Z",
+      "at": "2027-01-01T12:03:54.156Z",
       "note": "[\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"matches\",\n      22,\n      \"score\"\n    ],\n    \"message\": \"Invalid input: expected object, received array\"\n  },\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"matches\",\n      27,\n      \"score\"\n    ],\n    \"message\": \"Invalid input: expected object, received array\"\n  },\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"matches\",\n      31,\n      \"score\"\n    ],\n    \"message\": \"Invalid input: expected object, received array\"\n  },\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"matches\",\n      35,\n      \"score\"\n    ],\n    \"message\": \"Invalid input: expected object, received array\"\n  },\n  {\n    \"expected\": \"object\",\n    \"code\": \"invalid_type\",\n    \"path\": [\n      \"matches\",\n      47,\n      \"score\"\n    ],\n    \"message\": \"Invalid input: expected object, received array\"\n  }\n]",
       "ok": false
     }
