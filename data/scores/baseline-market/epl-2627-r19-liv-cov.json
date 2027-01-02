@@ -1,0 +1,25 @@
+{
+  "brier": 0.09132997999999999,
+  "guruId": "baseline-market",
+  "late": false,
+  "logLoss": 0.28143495969131427,
+  "marketFavourite": "H",
+  "matchId": "epl-2627-r19-liv-cov",
+  "points": {
+    "btts": 0.5,
+    "exact": 0,
+    "ou": 0.5,
+    "outcome": 1,
+    "total": 2,
+    "upset": 0
+  },
+  "result": {
+    "away": 1,
+    "home": 2,
+    "outcome": "H"
+  },
+  "resultHash": "e2433ac3278279ac90b51abed3d4dd9057d9e1f66541ad9cdfd13762a30e5a43",
+  "schemaVersion": 1,
+  "scoredAt": "2027-01-02T18:02:31.765Z",
+  "void": null
+}

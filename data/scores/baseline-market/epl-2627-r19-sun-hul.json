@@ -1,0 +1,25 @@
+{
+  "brier": 0.8704272200000001,
+  "guruId": "baseline-market",
+  "late": false,
+  "logLoss": 1.4020173215851268,
+  "marketFavourite": "H",
+  "matchId": "epl-2627-r19-sun-hul",
+  "points": {
+    "btts": 0,
+    "exact": 0,
+    "ou": 0,
+    "outcome": 0,
+    "total": 0,
+    "upset": 0
+  },
+  "result": {
+    "away": 1,
+    "home": 0,
+    "outcome": "A"
+  },
+  "resultHash": "389f7fbc8e058d61efa91d591e1dc5c5ad418fec3fb2d4aa68ec49ae4e7b784e",
+  "schemaVersion": 1,
+  "scoredAt": "2027-01-02T18:02:31.765Z",
+  "void": null
+}
